@@ -1,0 +1,62 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://www.aclaimant.com/plans-and-pricing
+sources:
+- https://www.aclaimant.com/plans-and-pricing
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T141238
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: negotiated
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: false
+note: No numeric price is published on the pricing page; Plans page lists three packages and a la carte
+  modules but shows no numeric prices; demo/contact only.
+plan_count: 3
+plans:
+- name: RMIS Basics
+  price_text: See a demo
+  period: none
+  included_quota: 'Incident Management & Claim Submission; add-on: OSHA Logs'
+- name: RMIS Core
+  price_text: See a demo
+  period: none
+  included_quota: 'Everything in RMIS Basics plus Claim Management & Analytics, Safety Reporting; add-ons:
+    SSO, Claim Data Pipeline, Core System Integrations'
+- name: RMIS Enterprise
+  price_text: See a demo
+  period: none
+  included_quota: 'Everything in Basics and Core plus Policy Management, Assets and Exposures; add-ons:
+    AI Insights, Benchmarking'
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models: []
+  units: []
+  plans:
+  - name: RMIS Basics
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: RMIS Core
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: RMIS Enterprise
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
